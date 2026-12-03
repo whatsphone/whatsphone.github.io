@@ -43,6 +43,8 @@ jobs:
               rel = p.relative_to(root)
               if any(part.startswith(".") or part == "node_modules" for part in rel.parts):
                   continue
+              if re.fullmatch(r"google[0-9a-f]+\.html", p.name):
+                  continue  # Search Console verification file, not a page
               html = p.read_text(encoding="utf-8")
               if url in html:
                   tagged.append(rel.as_posix())
