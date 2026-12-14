@@ -10,7 +10,6 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![No build step](https://img.shields.io/badge/build-none-brightgreen.svg)](index.html)
-[![No tracking](https://img.shields.io/badge/tracking-none-brightgreen.svg)](#-how-it-works)
 [![Hosted on GitHub Pages](https://img.shields.io/badge/hosted-GitHub_Pages-222?logo=github)](https://whatsphone.github.io/)
 
 <img src="docs/screenshot.png" alt="Whatsphone converting a phone number into a WhatsApp link" width="820">
@@ -34,7 +33,7 @@ WhatsApp won't let you message a number that isn't in your address book. So you 
 | 📋 | **One-tap paste** — grab a number straight from your clipboard |
 | 🔗 | **URL shortcuts** — pre-fill or jump straight to a chat from a link or bookmark |
 | 📱 | **Works everywhere** — one static page, mobile and desktop, no install |
-| 🔒 | **No accounts, no tracking, no storage** — your number never leaves your browser |
+| 🔒 | **No accounts, no storage** — your number never leaves your browser |
 
 ## 🚀 Usage
 
